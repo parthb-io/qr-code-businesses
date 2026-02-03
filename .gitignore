@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.ctx-cache/
+*.db
+*.db-journal
+.env
+.DS_Store
+coverage/
